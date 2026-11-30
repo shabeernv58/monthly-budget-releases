@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,6 +19,6 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 17,
-  "note": "Fixed: the plan bars in Actual vs plan show again, in each category's colour; Category screens remember where you came from: Cancel or Back goes one step back (edit \u2192 transaction \u2192 transactions \u2192 category), and Back from the category window returns to the Monthly tab; Teach the app: new types Bill p",
+  "note": "Fixed: a message you share or paste and then teach is now recorded straight away (a bill goes into Bills), not only the similar messages after it",
   "minApk": 0
 }
