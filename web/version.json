@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,7 +18,7 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 16,
-  "note": "Monthly tab \u203a Actual vs plan: each category shows its icon and colour. Tap one for its window: spent and left of the plan, average of the last 6 months, how you're doing against your usual pace, a chart of every month (tap a month), and Update planned amount, Transactions, Add expense and Delete cat",
+  "apk": 17,
+  "note": "Fixed: the plan bars in Actual vs plan show again, in each category's colour; Category screens remember where you came from: Cancel or Back goes one step back (edit \u2192 transaction \u2192 transactions \u2192 category), and Back from the category window returns to the Monthly tab; Teach the app: new types Bill p",
   "minApk": 0
 }

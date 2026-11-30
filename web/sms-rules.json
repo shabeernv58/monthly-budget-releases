@@ -194,5 +194,15 @@
         "cur"
       ]
     }
-  ]
+  ],
+  "guards": {
+    "_about": "Checks after a message is read. declined: never recorded. future: a money message only about something that will happen is not recorded. promo: an offer is not recorded unless it also names a card/account and says money moved. credit/debit decide the direction of a message the app couldn't fully read.",
+    "declined": "(?i)\\b(declined|was not (?:processed|successful|completed)|could not be (?:processed|completed)|has not been (?:processed|completed)|unsuccessful|insufficient (?:funds|balance)|failed|rejected|is blocked|has been blocked)\\b",
+    "future": "(?i)\\b(will be (?:debited|charged|deducted|paid|auto[- ]?debited|collected)|is scheduled|scheduled (?:for|on)|upcoming|due (?:on|by)|please pay|kindly pay|pay (?:before|by)|reminder)\\b",
+    "past": "(?i)\\b(debited|credited|used|paid|withdrawn|withdrawal|transferred|spent|purchased?|deducted|charged|received|refunded|deposited|sent)\\b",
+    "promo": "(?i)(\\b(offer|offers|cashback (?:up to|of up)|win|winner|apply now|limited time|exclusive|discount|% ?off|pre-?approved|eligible for|get up to|enjoy|t&c|terms apply|click|visit)\\b|https?://|www\\.)",
+    "ref": "(?i)(\\b(card|a/c|acct|account|ac no)\\b[^\\n]{0,25}?\\d{3,}|\\b(?:ending|xx+|\\*+)\\s*\\d{3,}|\\d{2,}x{2,}\\d{2,})",
+    "credit": "(?i)\\b(credited|received|refunded|deposited|reversed to your)\\b",
+    "debit": "(?i)\\b(debited|spent|purchase|withdrawn|withdrawal|deducted|charged|paid|used|transferred to|sent to)\\b"
+  }
 }
