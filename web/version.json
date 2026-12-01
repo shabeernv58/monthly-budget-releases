@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,6 +19,6 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 19,
-  "note": "Planner: pick the month of the first EMI, since banks differ on when it starts; Planner: choose whether typical spending is the average of the last 3, 6 or 12 months, and whether money moved to savings counts as spending (it does unless you untick it); UAE personal-loan limit is now checked against ",
+  "note": "Planner: lending rules for Saudi Arabia (SAMA), Kuwait (Central Bank of Kuwait), Bahrain (Central Bank of Bahrain) and Oman (Central Bank of Oman), each with its sources; Each country's limit is measured the way its regulator does it: gross salary, gross plus regular income, or net (take-home) pay; ",
   "minApk": 0
 }
