@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,7 +18,7 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 17,
-  "note": "Fixed: a message you share or paste and then teach is now recorded straight away (a bill goes into Bills), not only the similar messages after it",
+  "apk": 18,
+  "note": "One + button opens each tab's actions: Add, Loans (Budget tab) and the new Calculator. Pending actions (!) stays on its own; Calculator: + \u2212 \u00d7 \u00f7, brackets, % like a phone calculator (200 + 10% = 220), a history for this session, Copy, Paste, and Insert into the amount box you last used when a form i",
   "minApk": 0
 }
