@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,6 +19,6 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 19,
-  "note": "New Planner in the + button (Budget and Monthly tabs): price, down payment, rate and tenure give the EMI, total interest, total cost and what's left each month after all EMIs and your typical spending, with a fits, tight or doesn't-fit verdict and the reason; When can I afford it: walks forward as y",
+  "note": "Planner: pick the month of the first EMI, since banks differ on when it starts; Planner: choose whether typical spending is the average of the last 3, 6 or 12 months, and whether money moved to savings counts as spending (it does unless you untick it); UAE personal-loan limit is now checked against ",
   "minApk": 0
 }
