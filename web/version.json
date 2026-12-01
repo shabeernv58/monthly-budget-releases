@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,6 +19,6 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 19,
-  "note": "Planner: lending rules for Saudi Arabia (SAMA), Kuwait (Central Bank of Kuwait), Bahrain (Central Bank of Bahrain) and Oman (Central Bank of Oman), each with its sources; Each country's limit is measured the way its regulator does it: gross salary, gross plus regular income, or net (take-home) pay; ",
+  "note": "Planner: Qatar home-loan rules from Qatar Central Bank's July 2023 mortgage amendments (loan-to-value, tenure and the share of salary for Qataris and residents)",
   "minApk": 0
 }
