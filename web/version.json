@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,6 +19,6 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 18,
-  "note": "One + button opens each tab's actions: Add, Loans (Budget tab) and the new Calculator. Pending actions (!) stays on its own; Calculator: + \u2212 \u00d7 \u00f7, brackets, % like a phone calculator (200 + 10% = 220), a history for this session, Copy, Paste, and Insert into the amount box you last used when a form i",
+  "note": "Loans: add the interest type (reducing balance, flat rate or 0% plan), the annual rate and the first EMI month, and say whether the loan amount is what you borrowed or the total you repay; A loan with these details shows what's still to pay, principal left (or a settlement estimate for flat rates), ",
   "minApk": 0
 }
