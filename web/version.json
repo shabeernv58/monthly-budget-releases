@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,7 +18,7 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 18,
-  "note": "Loans: add the interest type (reducing balance, flat rate or 0% plan), the annual rate and the first EMI month, and say whether the loan amount is what you borrowed or the total you repay; A loan with these details shows what's still to pay, principal left (or a settlement estimate for flat rates), ",
+  "apk": 19,
+  "note": "New Planner in the + button (Budget and Monthly tabs): price, down payment, rate and tenure give the EMI, total interest, total cost and what's left each month after all EMIs and your typical spending, with a fits, tight or doesn't-fit verdict and the reason; When can I afford it: walks forward as y",
   "minApk": 0
 }
