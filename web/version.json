@@ -1,5 +1,5 @@
 {
-  "version": 39,
+  "version": 40,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,6 +19,6 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 19,
-  "note": "The tools button now shows the tab's tools as a small grid of their icons; on a tab with one tool it shows that tool and opens it straight away; Closing a tool you opened from the button (Close, Back or Cancel) takes you back to the tools; saving or finishing takes you back to the screen",
+  "note": "Payment due: a new tool in the tools button (Budget and Monthly tabs) to add your own payment reminders, once or every month. They show in the Bills list and use the bill reminder settings; Any Budget line can now have a payment due date; it reminds you until the line is ticked or the payment is mar",
   "minApk": 0
 }
