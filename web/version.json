@@ -1,5 +1,5 @@
 {
-  "version": 38,
+  "version": 39,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,6 +19,6 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 19,
-  "note": "Planner: Qatar home-loan rules from Qatar Central Bank's July 2023 mortgage amendments (loan-to-value, tenure and the share of salary for Qataris and residents)",
+  "note": "The tools button now shows the tab's tools as a small grid of their icons; on a tab with one tool it shows that tool and opens it straight away; Closing a tool you opened from the button (Close, Back or Cancel) takes you back to the tools; saving or finishing takes you back to the screen",
   "minApk": 0
 }
