@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,6 +19,6 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 20,
-  "note": "Settings \u203a Send feedback: write a suggestion or report a problem and your email app opens with it addressed to the developer. You see everything before you press Send; Guidance in the Planner and on loan pages now sits in cards with a Report button, for anything wrong, out of date, confusing or inap",
+  "note": "Settings \u203a Language: choose the app's language or follow the phone's. English for now; more languages will follow; Behind the scenes: the text of the Settings screens, notifications settings and the app lock now comes from a language file, ready for translation. Nothing should look different",
   "minApk": 0
 }
