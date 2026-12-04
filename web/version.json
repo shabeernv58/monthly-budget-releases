@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,6 +19,6 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 21,
-  "note": "App 1.21: the phone app's own text (notifications, their buttons, bill reminders, summaries, the unlock prompt and the update message) now comes from Android's language file and follows Settings \u203a Language. Nothing should look different in English; Small fixes in notifications: \"2 instalments\" now r",
+  "note": "Behind the scenes: groundwork for right-to-left languages such as Arabic. The layout mirrors (buttons, arrows, the tools button and month swipes), while amounts, the calculator, the PIN pad and charts stay left-to-right. Nothing should look different in English",
   "minApk": 0
 }
