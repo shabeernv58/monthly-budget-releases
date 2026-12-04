@@ -1,5 +1,5 @@
 {
-  "version": 44,
+  "version": 45,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,6 +19,6 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 20,
-  "note": "Behind the scenes: the Planner, Savings and Split screens now take their text from the language file. Nothing should look different; Fixed: a stray backslash in a few messages (for example \"doesn't\" in the teaching screen)",
+  "note": "Behind the scenes: the rest of the screens (Budget and Monthly tabs, Loans, bank messages, Settings lists, Excel export and backups) now take their text from the language file. Every screen is now ready for translation. Nothing should look different",
   "minApk": 0
 }
