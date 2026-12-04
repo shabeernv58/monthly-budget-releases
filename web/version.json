@@ -1,5 +1,5 @@
 {
-  "version": 49,
+  "version": 50,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,7 +18,84 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 22,
-  "note": "Behind the scenes: the built-in category names (Housing, Groceries, Other and the rest) and \"Me\" in Split groups are now shown through the language file, so they will appear in your language while staying the same in your data. A category you named or renamed shows exactly as you typed it; Behind th",
-  "minApk": 0
+  "apk": 23,
+  "note": "Fixed: in Savings, a deposit or withdrawal in one pot was also counted in another pot (usually the first in the list). Balances are now right, entries saved before the fix are corrected automatically, and a save that would change any other pot is refused; Budget tab: a summary between Income and Exp",
+  "minApk": 0,
+  "notes": [
+    {
+      "v": 50,
+      "changes": [
+        "Fixed: in Savings, a deposit or withdrawal in one pot was also counted in another pot (usually the first in the list). Balances are now right, entries saved before the fix are corrected automatically, and a save that would change any other pot is refused",
+        "Budget tab: a summary between Income and Expenses shows total income, expenses entered, what's still to pay (lines not ticked) and the balance from income after the lines you've ticked",
+        "Budget tab: the \"Not yet debited\" field is gone from expenses; ticking a line is how you mark it paid. In the Excel export that column is now \"Done\"",
+        "The + is its own button above the tools button, so adding is one tap. The tools now include Feedback",
+        "Example text in forms no longer names companies (\"e.g. Card purchase\", \"e.g. Groceries \u2013 supermarket\")",
+        "App 1.23: payment reminders say what is due, how much, the weekday and date and how many days are left, e.g. \"ENBD card \u2013 AED 1,234 is due on Friday 4 Dec (in 3 days)\", with a bell and a calendar badge (teal coming up, saffron today, red overdue). Bill and card-statement notifications and EMI reminders use the same wording",
+        "App 1.23: when an app you haven't picked posts what reads like a card or account transaction, the app asks once whether it is your bank app. Yes records it and ticks the app in Settings \u203a Bank SMS & bills; No means that app is never read",
+        "App 1.23: updates show what's new with Update now or Later, and ask again each time you come back to the app (at most once an hour) until installed"
+      ]
+    },
+    {
+      "v": 49,
+      "changes": [
+        "Behind the scenes: the built-in category names (Housing, Groceries, Other and the rest) and \"Me\" in Split groups are now shown through the language file, so they will appear in your language while staying the same in your data. A category you named or renamed shows exactly as you typed it",
+        "Behind the scenes: about 45 small bits of text that were still typed into the code (\"pending\", \"due\", \"of\", \"months\" and others) moved to the language file, and the build now checks every translation: complete, same values, nothing left in English, and redone whenever the English changes. Nothing should look different in English, except \"1 item\" now reads right in Settings \u203a Categories"
+      ]
+    },
+    {
+      "v": 48,
+      "changes": [
+        "Settings \u203a Language \u203a Digits: show numbers in Western (123) or Arabic (\u0661\u0662\u0663) digits, or Automatic (Western for English, the phone's choice for Arabic). Only the display changes: amounts are saved, backed up and exported the same way",
+        "App 1.22: notifications follow the Digits choice, and bank messages written with Arabic digits are read like any other",
+        "Amount fields and the calculator's Paste accept Arabic digits"
+      ]
+    },
+    {
+      "v": 47,
+      "changes": [
+        "Behind the scenes: groundwork for right-to-left languages such as Arabic. The layout mirrors (buttons, arrows, the tools button and month swipes), while amounts, the calculator, the PIN pad and charts stay left-to-right. Nothing should look different in English"
+      ]
+    },
+    {
+      "v": 46,
+      "changes": [
+        "App 1.21: the phone app's own text (notifications, their buttons, bill reminders, summaries, the unlock prompt and the update message) now comes from Android's language file and follows Settings \u203a Language. Nothing should look different in English",
+        "Small fixes in notifications: \"2 instalments\" now reads right for one instalment, and a stray dot or double space no longer appears when a message has no shop or card"
+      ]
+    },
+    {
+      "v": 45,
+      "changes": [
+        "Behind the scenes: the rest of the screens (Budget and Monthly tabs, Loans, bank messages, Settings lists, Excel export and backups) now take their text from the language file. Every screen is now ready for translation. Nothing should look different"
+      ]
+    },
+    {
+      "v": 44,
+      "changes": [
+        "Behind the scenes: the Planner, Savings and Split screens now take their text from the language file. Nothing should look different",
+        "Fixed: a stray backslash in a few messages (for example \"doesn't\" in the teaching screen)"
+      ]
+    },
+    {
+      "v": 43,
+      "changes": [
+        "Behind the scenes: the calculator, loan tools, category windows, teaching screens, feedback and guidance reports now take their text from the language file. Nothing should look different"
+      ]
+    },
+    {
+      "v": 42,
+      "changes": [
+        "Settings \u203a Language: choose the app's language or follow the phone's. English for now; more languages will follow",
+        "Behind the scenes: the text of the Settings screens, notifications settings and the app lock now comes from a language file, ready for translation. Nothing should look different"
+      ]
+    },
+    {
+      "v": 41,
+      "changes": [
+        "Settings \u203a Send feedback: write a suggestion or report a problem and your email app opens with it addressed to the developer. You see everything before you press Send",
+        "Guidance in the Planner and on loan pages now sits in cards with a Report button, for anything wrong, out of date, confusing or inappropriate",
+        "App 1.20 opens your email app for feedback and reports; older versions show the message to copy instead"
+      ]
+    }
+  ]
 }
