@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,7 +18,7 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 20,
-  "note": "Behind the scenes: the rest of the screens (Budget and Monthly tabs, Loans, bank messages, Settings lists, Excel export and backups) now take their text from the language file. Every screen is now ready for translation. Nothing should look different",
+  "apk": 21,
+  "note": "App 1.21: the phone app's own text (notifications, their buttons, bill reminders, summaries, the unlock prompt and the update message) now comes from Android's language file and follows Settings \u203a Language. Nothing should look different in English; Small fixes in notifications: \"2 instalments\" now r",
   "minApk": 0
 }
