@@ -1,5 +1,5 @@
 {
-  "version": 48,
+  "version": 49,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,6 +19,6 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 22,
-  "note": "Settings \u203a Language \u203a Digits: show numbers in Western (123) or Arabic (\u0661\u0662\u0663) digits, or Automatic (Western for English, the phone's choice for Arabic). Only the display changes: amounts are saved, backed up and exported the same way; App 1.22: notifications follow the Digits choice, and bank messages",
+  "note": "Behind the scenes: the built-in category names (Housing, Groceries, Other and the rest) and \"Me\" in Split groups are now shown through the language file, so they will appear in your language while staying the same in your data. A category you named or renamed shows exactly as you typed it; Behind th",
   "minApk": 0
 }
