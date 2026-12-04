@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,7 +18,7 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 21,
-  "note": "Behind the scenes: groundwork for right-to-left languages such as Arabic. The layout mirrors (buttons, arrows, the tools button and month swipes), while amounts, the calculator, the PIN pad and charts stay left-to-right. Nothing should look different in English",
+  "apk": 22,
+  "note": "Settings \u203a Language \u203a Digits: show numbers in Western (123) or Arabic (\u0661\u0662\u0663) digits, or Automatic (Western for English, the phone's choice for Arabic). Only the display changes: amounts are saved, backed up and exported the same way; App 1.22: notifications follow the Digits choice, and bank messages",
   "minApk": 0
 }
