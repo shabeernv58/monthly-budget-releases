@@ -1,5 +1,5 @@
 {
-  "version": 52,
+  "version": 53,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,10 +18,16 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 25,
-  "note": "The app is now called Sitrio, with its new icon (wallet and swoosh on teal). Your data, backups and updates carry on exactly as before; New look: warm ivory background with white cards, deep teal buttons, saffron for the + button and selected choices, green for income and terracotta for spending. Da",
+  "apk": 26,
+  "note": "App 1.26: the home-screen icon's hidden edge (only seen while the icon opens, closes or zooms) is now plain teal instead of a mirrored copy of the artwork. The icon itself looks the same",
   "minApk": 0,
   "notes": [
+    {
+      "v": 53,
+      "changes": [
+        "App 1.26: the home-screen icon's hidden edge (only seen while the icon opens, closes or zooms) is now plain teal instead of a mirrored copy of the artwork. The icon itself looks the same"
+      ]
+    },
     {
       "v": 52,
       "changes": [
@@ -91,12 +97,6 @@
       "changes": [
         "Behind the scenes: the Planner, Savings and Split screens now take their text from the language file. Nothing should look different",
         "Fixed: a stray backslash in a few messages (for example \"doesn't\" in the teaching screen)"
-      ]
-    },
-    {
-      "v": 43,
-      "changes": [
-        "Behind the scenes: the calculator, loan tools, category windows, teaching screens, feedback and guidance reports now take their text from the language file. Nothing should look different"
       ]
     }
   ]
