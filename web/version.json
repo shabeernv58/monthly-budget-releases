@@ -1,5 +1,5 @@
 {
-  "version": 51,
+  "version": 52,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,10 +18,19 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 24,
-  "note": "Feedback is its own round button (green by default), out of the tools. Settings \u203a Appearance \u203a Feedback button: put it on the left or right, hide it, and pick its colour; The feedback form says plainly: your privacy is protected, none of your app data is shared. It also has a Copy message button; Ap",
+  "apk": 25,
+  "note": "The app is now called Sitrio, with its new icon (wallet and swoosh on teal). Your data, backups and updates carry on exactly as before; New look: warm ivory background with white cards, deep teal buttons, saffron for the + button and selected choices, green for income and terracotta for spending. Da",
   "minApk": 0,
   "notes": [
+    {
+      "v": 52,
+      "changes": [
+        "The app is now called Sitrio, with its new icon (wallet and swoosh on teal). Your data, backups and updates carry on exactly as before",
+        "New look: warm ivory background with white cards, deep teal buttons, saffron for the + button and selected choices, green for income and terracotta for spending. Dark mode uses its own \"Saffron Tide\" colours. If you had the old pink accent it changes to teal once; you can still pick another in Settings \u203a Appearance",
+        "The Sitrio logo appears in Settings \u203a About and on the lock screen. Excel exports are named Sitrio_budget_\u2026",
+        "App 1.25: the home-screen icon and name, the launch screen colours and notification badge colours follow the new look"
+      ]
+    },
     {
       "v": 51,
       "changes": [
@@ -88,13 +97,6 @@
       "v": 43,
       "changes": [
         "Behind the scenes: the calculator, loan tools, category windows, teaching screens, feedback and guidance reports now take their text from the language file. Nothing should look different"
-      ]
-    },
-    {
-      "v": 42,
-      "changes": [
-        "Settings \u203a Language: choose the app's language or follow the phone's. English for now; more languages will follow",
-        "Behind the scenes: the text of the Settings screens, notifications settings and the app lock now comes from a language file, ready for translation. Nothing should look different"
       ]
     }
   ]
