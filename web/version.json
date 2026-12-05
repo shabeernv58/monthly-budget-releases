@@ -1,5 +1,5 @@
 {
-  "version": 50,
+  "version": 51,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,10 +18,18 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 23,
-  "note": "Fixed: in Savings, a deposit or withdrawal in one pot was also counted in another pot (usually the first in the list). Balances are now right, entries saved before the fix are corrected automatically, and a save that would change any other pot is refused; Budget tab: a summary between Income and Exp",
+  "apk": 24,
+  "note": "Feedback is its own round button (green by default), out of the tools. Settings \u203a Appearance \u203a Feedback button: put it on the left or right, hide it, and pick its colour; The feedback form says plainly: your privacy is protected, none of your app data is shared. It also has a Copy message button; Ap",
   "minApk": 0,
   "notes": [
+    {
+      "v": 51,
+      "changes": [
+        "Feedback is its own round button (green by default), out of the tools. Settings \u203a Appearance \u203a Feedback button: put it on the left or right, hide it, and pick its colour",
+        "The feedback form says plainly: your privacy is protected, none of your app data is shared. It also has a Copy message button",
+        "App 1.24: the email app now opens with the subject filled in (what it's about and the app version, e.g. \"Suggestion \u2013 Monthly Budget 1.24 (screens v51)\") and your message in the body"
+      ]
+    },
     {
       "v": 50,
       "changes": [
@@ -87,14 +95,6 @@
       "changes": [
         "Settings \u203a Language: choose the app's language or follow the phone's. English for now; more languages will follow",
         "Behind the scenes: the text of the Settings screens, notifications settings and the app lock now comes from a language file, ready for translation. Nothing should look different"
-      ]
-    },
-    {
-      "v": 41,
-      "changes": [
-        "Settings \u203a Send feedback: write a suggestion or report a problem and your email app opens with it addressed to the developer. You see everything before you press Send",
-        "Guidance in the Planner and on loan pages now sits in cards with a Report button, for anything wrong, out of date, confusing or inappropriate",
-        "App 1.20 opens your email app for feedback and reports; older versions show the message to copy instead"
       ]
     }
   ]
