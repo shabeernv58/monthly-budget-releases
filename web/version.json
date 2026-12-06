@@ -1,5 +1,5 @@
 {
-  "version": 56,
+  "version": 57,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,9 +19,17 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 27,
-  "note": "Budget tab: tapping Monthly EMIs shows only the EMI lines, and tapping Put into savings jumps to the month's savings. Saved this month and Spent from savings open to show each entry. New category filter above the expense list. The summary now shows Still to pay and Salary balance; Feedback and guida",
+  "note": "Savings: a + button replaces the Deposit, Withdraw, Move and New pot buttons. On a pot's page it adds a deposit, withdrawal or move for that pot. A new deposit can start a New pot from its pot list and returns with what you typed. The timeline can be filtered to deposits or withdrawals; Budget tab: ",
   "minApk": 0,
   "notes": [
+    {
+      "v": 57,
+      "changes": [
+        "Savings: a + button replaces the Deposit, Withdraw, Move and New pot buttons. On a pot's page it adds a deposit, withdrawal or move for that pot. A new deposit can start a New pot from its pot list and returns with what you typed. The timeline can be filtered to deposits or withdrawals",
+        "Budget tab: the category filter is a dropdown, and every tab scrolls far enough to clear the buttons on the right",
+        "Feedback button: 14 icons to pick from in Settings > Appearance, all about getting in touch"
+      ]
+    },
     {
       "v": 56,
       "changes": [
@@ -96,12 +104,6 @@
         "Settings \u203a Language \u203a Digits: show numbers in Western (123) or Arabic (\u0661\u0662\u0663) digits, or Automatic (Western for English, the phone's choice for Arabic). Only the display changes: amounts are saved, backed up and exported the same way",
         "App 1.22: notifications follow the Digits choice, and bank messages written with Arabic digits are read like any other",
         "Amount fields and the calculator's Paste accept Arabic digits"
-      ]
-    },
-    {
-      "v": 47,
-      "changes": [
-        "Behind the scenes: groundwork for right-to-left languages such as Arabic. The layout mirrors (buttons, arrows, the tools button and month swipes), while amounts, the calculator, the PIN pad and charts stay left-to-right. Nothing should look different in English"
       ]
     }
   ]
