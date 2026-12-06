@@ -1,5 +1,5 @@
 {
-  "version": 53,
+  "version": 54,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,10 +18,21 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 26,
-  "note": "App 1.26: the home-screen icon's hidden edge (only seen while the icon opens, closes or zooms) is now plain teal instead of a mirrored copy of the artwork. The icon itself looks the same",
+  "apk": 27,
+  "note": "Teaching a message: pick the category for that kind of message; every similar waiting message is recorded under it (and later ones too). The screen shows how many waiting messages the pattern reads and which it won't yet; Pending actions stay open while you fix them: Save, Cancel or teaching brings ",
   "minApk": 0,
   "notes": [
+    {
+      "v": 54,
+      "changes": [
+        "Teaching a message: pick the category for that kind of message; every similar waiting message is recorded under it (and later ones too). The screen shows how many waiting messages the pattern reads and which it won't yet",
+        "Pending actions stay open while you fix them: Save, Cancel or teaching brings you back to the list until it's empty",
+        "Leaving a form or a settings screen you changed (Back or tapping outside) asks: Save, Don't save or Keep editing. Cancel still closes without asking",
+        "The edit screen's Save, Cancel and Not a transaction buttons sit on one line on any screen, and it now asks whether a card is a credit or debit card",
+        "Feedback on the right sits directly above the + (or the ! when something is pending), with no gap",
+        "App 1.27: transaction notifications show just two written buttons, Not a transaction and Edit; Edit opens the edit screen with everything else. The notification-buttons setting is gone"
+      ]
+    },
     {
       "v": 53,
       "changes": [
@@ -90,13 +101,6 @@
       "v": 45,
       "changes": [
         "Behind the scenes: the rest of the screens (Budget and Monthly tabs, Loans, bank messages, Settings lists, Excel export and backups) now take their text from the language file. Every screen is now ready for translation. Nothing should look different"
-      ]
-    },
-    {
-      "v": 44,
-      "changes": [
-        "Behind the scenes: the Planner, Savings and Split screens now take their text from the language file. Nothing should look different",
-        "Fixed: a stray backslash in a few messages (for example \"doesn't\" in the teaching screen)"
       ]
     }
   ]
