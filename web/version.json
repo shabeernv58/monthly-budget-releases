@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,9 +19,15 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 27,
-  "note": "Teaching a message: pick the category for that kind of message; every similar waiting message is recorded under it (and later ones too). The screen shows how many waiting messages the pattern reads and which it won't yet; Pending actions stay open while you fix them: Save, Cancel or teaching brings ",
+  "note": "A message pattern you teach is trusted as soon as you save it, so later messages it reads are recorded straight away instead of asking \"Is this right?\" first. Patterns taught before are trusted too, and messages they read that were waiting for that check are recorded. If a pattern ever reads somethi",
   "minApk": 0,
   "notes": [
+    {
+      "v": 55,
+      "changes": [
+        "A message pattern you teach is trusted as soon as you save it, so later messages it reads are recorded straight away instead of asking \"Is this right?\" first. Patterns taught before are trusted too, and messages they read that were waiting for that check are recorded. If a pattern ever reads something wrong, open the transaction and use Fix the pattern"
+      ]
+    },
     {
       "v": 54,
       "changes": [
@@ -95,12 +101,6 @@
       "changes": [
         "App 1.21: the phone app's own text (notifications, their buttons, bill reminders, summaries, the unlock prompt and the update message) now comes from Android's language file and follows Settings \u203a Language. Nothing should look different in English",
         "Small fixes in notifications: \"2 instalments\" now reads right for one instalment, and a stray dot or double space no longer appears when a message has no shop or card"
-      ]
-    },
-    {
-      "v": 45,
-      "changes": [
-        "Behind the scenes: the rest of the screens (Budget and Monthly tabs, Loans, bank messages, Settings lists, Excel export and backups) now take their text from the language file. Every screen is now ready for translation. Nothing should look different"
       ]
     }
   ]
