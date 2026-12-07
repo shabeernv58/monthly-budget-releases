@@ -1,5 +1,5 @@
 {
-  "version": 59,
+  "version": 60,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,9 +19,15 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 28,
-  "note": "Budget tab: Expenses and + Add sit on one line; the Categories button there is gone (arrange and edit categories in Settings > Categories). Filter by category is now a dropdown that shows each category's icon, name and number of lines, like the category list",
+  "note": "Planner: typing in \"Extra a month\" now adds each digit at the end (typing 5 then 8 gave 85 before, because the cursor jumped to the start after every digit)",
   "minApk": 0,
   "notes": [
+    {
+      "v": 60,
+      "changes": [
+        "Planner: typing in \"Extra a month\" now adds each digit at the end (typing 5 then 8 gave 85 before, because the cursor jumped to the start after every digit)"
+      ]
+    },
     {
       "v": 59,
       "changes": [
@@ -90,19 +96,6 @@
         "Feedback is its own round button (green by default), out of the tools. Settings \u203a Appearance \u203a Feedback button: put it on the left or right, hide it, and pick its colour",
         "The feedback form says plainly: your privacy is protected, none of your app data is shared. It also has a Copy message button",
         "App 1.24: the email app now opens with the subject filled in (what it's about and the app version, e.g. \"Suggestion \u2013 Monthly Budget 1.24 (screens v51)\") and your message in the body"
-      ]
-    },
-    {
-      "v": 50,
-      "changes": [
-        "Fixed: in Savings, a deposit or withdrawal in one pot was also counted in another pot (usually the first in the list). Balances are now right, entries saved before the fix are corrected automatically, and a save that would change any other pot is refused",
-        "Budget tab: a summary between Income and Expenses shows total income, expenses entered, what's still to pay (lines not ticked) and the balance from income after the lines you've ticked",
-        "Budget tab: the \"Not yet debited\" field is gone from expenses; ticking a line is how you mark it paid. In the Excel export that column is now \"Done\"",
-        "The + is its own button above the tools button, so adding is one tap. The tools now include Feedback",
-        "Example text in forms no longer names companies (\"e.g. Card purchase\", \"e.g. Groceries \u2013 supermarket\")",
-        "App 1.23: payment reminders say what is due, how much, the weekday and date and how many days are left, e.g. \"ENBD card \u2013 AED 1,234 is due on Friday 4 Dec (in 3 days)\", with a bell and a calendar badge (teal coming up, saffron today, red overdue). Bill and card-statement notifications and EMI reminders use the same wording",
-        "App 1.23: when an app you haven't picked posts what reads like a card or account transaction, the app asks once whether it is your bank app. Yes records it and ticks the app in Settings \u203a Bank SMS & bills; No means that app is never read",
-        "App 1.23: updates show what's new with Update now or Later, and ask again each time you come back to the app (at most once an hour) until installed"
       ]
     }
   ]
