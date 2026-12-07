@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,9 +19,15 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 28,
-  "note": "One tools button: Add, Pending actions (its count shows on the button) and Feedback now sit in it with the other tools, and the separate round buttons are gone. Settings has the button too, with Feedback in it; Add buttons beside Expenses (Budget tab) and Pots (Savings), and above Bills (Monthly tab",
+  "note": "Budget tab: Expenses and + Add sit on one line; the Categories button there is gone (arrange and edit categories in Settings > Categories). Filter by category is now a dropdown that shows each category's icon, name and number of lines, like the category list",
   "minApk": 0,
   "notes": [
+    {
+      "v": 59,
+      "changes": [
+        "Budget tab: Expenses and + Add sit on one line; the Categories button there is gone (arrange and edit categories in Settings > Categories). Filter by category is now a dropdown that shows each category's icon, name and number of lines, like the category list"
+      ]
+    },
     {
       "v": 58,
       "changes": [
@@ -97,13 +103,6 @@
         "App 1.23: payment reminders say what is due, how much, the weekday and date and how many days are left, e.g. \"ENBD card \u2013 AED 1,234 is due on Friday 4 Dec (in 3 days)\", with a bell and a calendar badge (teal coming up, saffron today, red overdue). Bill and card-statement notifications and EMI reminders use the same wording",
         "App 1.23: when an app you haven't picked posts what reads like a card or account transaction, the app asks once whether it is your bank app. Yes records it and ticks the app in Settings \u203a Bank SMS & bills; No means that app is never read",
         "App 1.23: updates show what's new with Update now or Later, and ask again each time you come back to the app (at most once an hour) until installed"
-      ]
-    },
-    {
-      "v": 49,
-      "changes": [
-        "Behind the scenes: the built-in category names (Housing, Groceries, Other and the rest) and \"Me\" in Split groups are now shown through the language file, so they will appear in your language while staying the same in your data. A category you named or renamed shows exactly as you typed it",
-        "Behind the scenes: about 45 small bits of text that were still typed into the code (\"pending\", \"due\", \"of\", \"months\" and others) moved to the language file, and the build now checks every translation: complete, same values, nothing left in English, and redone whenever the English changes. Nothing should look different in English, except \"1 item\" now reads right in Settings \u203a Categories"
       ]
     }
   ]
