@@ -1,5 +1,5 @@
 {
-  "version": 57,
+  "version": 58,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,10 +18,18 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 27,
-  "note": "Savings: a + button replaces the Deposit, Withdraw, Move and New pot buttons. On a pot's page it adds a deposit, withdrawal or move for that pot. A new deposit can start a New pot from its pot list and returns with what you typed. The timeline can be filtered to deposits or withdrawals; Budget tab: ",
+  "apk": 28,
+  "note": "One tools button: Add, Pending actions (its count shows on the button) and Feedback now sit in it with the other tools, and the separate round buttons are gone. Settings has the button too, with Feedback in it; Add buttons beside Expenses (Budget tab) and Pots (Savings), and above Bills (Monthly tab",
   "minApk": 0,
   "notes": [
+    {
+      "v": 58,
+      "changes": [
+        "One tools button: Add, Pending actions (its count shows on the button) and Feedback now sit in it with the other tools, and the separate round buttons are gone. Settings has the button too, with Feedback in it",
+        "Add buttons beside Expenses (Budget tab) and Pots (Savings), and above Bills (Monthly tab)",
+        "Settings > Appearance: the Feedback position setting is gone; its icon and colour stay"
+      ]
+    },
     {
       "v": 57,
       "changes": [
@@ -96,14 +104,6 @@
       "changes": [
         "Behind the scenes: the built-in category names (Housing, Groceries, Other and the rest) and \"Me\" in Split groups are now shown through the language file, so they will appear in your language while staying the same in your data. A category you named or renamed shows exactly as you typed it",
         "Behind the scenes: about 45 small bits of text that were still typed into the code (\"pending\", \"due\", \"of\", \"months\" and others) moved to the language file, and the build now checks every translation: complete, same values, nothing left in English, and redone whenever the English changes. Nothing should look different in English, except \"1 item\" now reads right in Settings \u203a Categories"
-      ]
-    },
-    {
-      "v": 48,
-      "changes": [
-        "Settings \u203a Language \u203a Digits: show numbers in Western (123) or Arabic (\u0661\u0662\u0663) digits, or Automatic (Western for English, the phone's choice for Arabic). Only the display changes: amounts are saved, backed up and exported the same way",
-        "App 1.22: notifications follow the Digits choice, and bank messages written with Arabic digits are read like any other",
-        "Amount fields and the calculator's Paste accept Arabic digits"
       ]
     }
   ]
