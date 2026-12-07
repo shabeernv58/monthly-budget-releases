@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,9 +19,18 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 28,
-  "note": "Planner: typing in \"Extra a month\" now adds each digit at the end (typing 5 then 8 gave 85 before, because the cursor jumped to the start after every digit)",
+  "note": "Repeating payments (Payment due, every month): next month's reminder is there straight away, not only after this one has passed. A new amount follows to the later reminders, and deleting one stops the repeat; Repeating budget lines (Repeats every month): saving one puts the new amount into every lat",
   "minApk": 0,
   "notes": [
+    {
+      "v": 61,
+      "changes": [
+        "Repeating payments (Payment due, every month): next month's reminder is there straight away, not only after this one has passed. A new amount follows to the later reminders, and deleting one stops the repeat",
+        "Repeating budget lines (Repeats every month): saving one puts the new amount into every later month that has the same line (lines you've ticked as done keep theirs), and adds it to later months that don't have it yet. A toast says how many months were updated",
+        "Start month list: each entry is one line with its amount at the right; tap it to see the full text and details. Tick boxes are now rounded squares in the app's colour, in every form",
+        "Amounts that don't fit their box (Planner results, summary tiles, big totals) now get a little smaller instead of running out of the box; the Planned / Actual table on the Monthly tab fits narrow phones"
+      ]
+    },
     {
       "v": 60,
       "changes": [
@@ -88,14 +97,6 @@
         "New look: warm ivory background with white cards, deep teal buttons, saffron for the + button and selected choices, green for income and terracotta for spending. Dark mode uses its own \"Saffron Tide\" colours. If you had the old pink accent it changes to teal once; you can still pick another in Settings \u203a Appearance",
         "The Sitrio logo appears in Settings \u203a About and on the lock screen. Excel exports are named Sitrio_budget_\u2026",
         "App 1.25: the home-screen icon and name, the launch screen colours and notification badge colours follow the new look"
-      ]
-    },
-    {
-      "v": 51,
-      "changes": [
-        "Feedback is its own round button (green by default), out of the tools. Settings \u203a Appearance \u203a Feedback button: put it on the left or right, hide it, and pick its colour",
-        "The feedback form says plainly: your privacy is protected, none of your app data is shared. It also has a Copy message button",
-        "App 1.24: the email app now opens with the subject filled in (what it's about and the app version, e.g. \"Suggestion \u2013 Monthly Budget 1.24 (screens v51)\") and your message in the body"
       ]
     }
   ]
