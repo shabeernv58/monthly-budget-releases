@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,9 +19,16 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 29,
-  "note": "Loans: Defer this month's EMI on a loan's page. No EMI that month, its interest is added to what you owe, the loan runs a month longer and the last EMI is larger, the way banks do it. Deferments are listed with the payments and can be removed; Loans: a loan without a rate now has one worked out from",
+  "note": "Loans: each loan shows the amount taken, in the list and under its name on its page; A loan's page: Pay EMI and Extra payment at the top, Edit as a pencil beside the name. On a paid-off or closed loan the two buttons are faded and say why when tapped",
   "minApk": 0,
   "notes": [
+    {
+      "v": 65,
+      "changes": [
+        "Loans: each loan shows the amount taken, in the list and under its name on its page",
+        "A loan's page: Pay EMI and Extra payment at the top, Edit as a pencil beside the name. On a paid-off or closed loan the two buttons are faded and say why when tapped"
+      ]
+    },
     {
       "v": 64,
       "changes": [
@@ -89,12 +96,6 @@
         "Budget tab: tapping Monthly EMIs shows only the EMI lines, and tapping Put into savings jumps to the month's savings. Saved this month and Spent from savings open to show each entry. New category filter above the expense list. The summary now shows Still to pay and Salary balance",
         "Feedback and guidance-report emails no longer repeat the app and screen versions in the message; they stay in the subject",
         "Feedback button: no gap above the bottom in Settings, and you can choose its icon (Settings > Appearance > Feedback button)"
-      ]
-    },
-    {
-      "v": 55,
-      "changes": [
-        "A message pattern you teach is trusted as soon as you save it, so later messages it reads are recorded straight away instead of asking \"Is this right?\" first. Patterns taught before are trusted too, and messages they read that were waiting for that check are recorded. If a pattern ever reads something wrong, open the transaction and use Fix the pattern"
       ]
     }
   ]
