@@ -1,5 +1,5 @@
 {
-  "version": 62,
+  "version": 63,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,9 +19,15 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 29,
-  "note": "Monthly tab: tapping Salary credited or Extra cash received shows that month's credits with date, source and amount (bank SMS and the ones you entered); tap any of them to edit it. The round + inside each tile adds a new one; Salary is now a list like extra cash. A salary total you typed earlier bec",
+  "note": "Loans & EMIs has its own month at the top: swipe or use the arrows to see any month. Months still to come show each fixed-EMI loan as if paid on schedule, marked Projected; nothing is recorded by browsing. Back returns to the Budget tab month you came from",
   "minApk": 0,
   "notes": [
+    {
+      "v": 63,
+      "changes": [
+        "Loans & EMIs has its own month at the top: swipe or use the arrows to see any month. Months still to come show each fixed-EMI loan as if paid on schedule, marked Projected; nothing is recorded by browsing. Back returns to the Budget tab month you came from"
+      ]
+    },
     {
       "v": 62,
       "changes": [
@@ -91,12 +97,6 @@
         "The edit screen's Save, Cancel and Not a transaction buttons sit on one line on any screen, and it now asks whether a card is a credit or debit card",
         "Feedback on the right sits directly above the + (or the ! when something is pending), with no gap",
         "App 1.27: transaction notifications show just two written buttons, Not a transaction and Edit; Edit opens the edit screen with everything else. The notification-buttons setting is gone"
-      ]
-    },
-    {
-      "v": 53,
-      "changes": [
-        "App 1.26: the home-screen icon's hidden edge (only seen while the icon opens, closes or zooms) is now plain teal instead of a mirrored copy of the artwork. The icon itself looks the same"
       ]
     }
   ]
