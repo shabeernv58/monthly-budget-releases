@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,9 +19,18 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 29,
-  "note": "Loans & EMIs has its own month at the top: swipe or use the arrows to see any month. Months still to come show each fixed-EMI loan as if paid on schedule, marked Projected; nothing is recorded by browsing. Back returns to the Budget tab month you came from",
+  "note": "Loans: Defer this month's EMI on a loan's page. No EMI that month, its interest is added to what you owe, the loan runs a month longer and the last EMI is larger, the way banks do it. Deferments are listed with the payments and can be removed; Loans: a loan without a rate now has one worked out from",
   "minApk": 0,
   "notes": [
+    {
+      "v": 64,
+      "changes": [
+        "Loans: Defer this month's EMI on a loan's page. No EMI that month, its interest is added to what you owe, the loan runs a month longer and the last EMI is larger, the way banks do it. Deferments are listed with the payments and can be removed",
+        "Loans: a loan without a rate now has one worked out from its amount, EMI and tenure (0% when the EMIs add up to the amount), so every loan shows EMIs left, its closing month and interest. Use this rate saves it",
+        "Edit loan: Amount paid is worked out from the EMIs paid; new Outstanding principal (from your bank) with its date, which the loan is then calculated from",
+        "Loans list shows EMIs left for each loan; a loan's page shows what's still to pay, EMIs left, the month it closes with the current EMI and the last EMI when it differs"
+      ]
+    },
     {
       "v": 63,
       "changes": [
@@ -86,17 +95,6 @@
       "v": 55,
       "changes": [
         "A message pattern you teach is trusted as soon as you save it, so later messages it reads are recorded straight away instead of asking \"Is this right?\" first. Patterns taught before are trusted too, and messages they read that were waiting for that check are recorded. If a pattern ever reads something wrong, open the transaction and use Fix the pattern"
-      ]
-    },
-    {
-      "v": 54,
-      "changes": [
-        "Teaching a message: pick the category for that kind of message; every similar waiting message is recorded under it (and later ones too). The screen shows how many waiting messages the pattern reads and which it won't yet",
-        "Pending actions stay open while you fix them: Save, Cancel or teaching brings you back to the list until it's empty",
-        "Leaving a form or a settings screen you changed (Back or tapping outside) asks: Save, Don't save or Keep editing. Cancel still closes without asking",
-        "The edit screen's Save, Cancel and Not a transaction buttons sit on one line on any screen, and it now asks whether a card is a credit or debit card",
-        "Feedback on the right sits directly above the + (or the ! when something is pending), with no gap",
-        "App 1.27: transaction notifications show just two written buttons, Not a transaction and Edit; Edit opens the edit screen with everything else. The notification-buttons setting is gone"
       ]
     }
   ]
