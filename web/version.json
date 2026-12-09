@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,9 +19,20 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 29,
-  "note": "Loans: each loan shows the amount taken, in the list and under its name on its page; A loan's page: Pay EMI and Extra payment at the top, Edit as a pencil beside the name. On a paid-off or closed loan the two buttons are faded and say why when tapped",
+  "note": "Tick-box lines (e.g. Deducted automatically every month, Closed / settled) are normal size again in every form; Save, Cancel and Delete stay at the bottom of the screen while you scroll a form; A small calculator button sits in every amount box; Loans: Back, Cancel or Save from Pay EMI or Extra paym",
   "minApk": 0,
   "notes": [
+    {
+      "v": 66,
+      "changes": [
+        "Tick-box lines (e.g. Deducted automatically every month, Closed / settled) are normal size again in every form",
+        "Save, Cancel and Delete stay at the bottom of the screen while you scroll a form",
+        "A small calculator button sits in every amount box",
+        "Loans: Back, Cancel or Save from Pay EMI or Extra payment returns to that loan's page",
+        "Edit loan: Amount paid is no longer typed for a loan with a fixed EMI (loans without one keep Already repaid before adding it); the annual rate can only be typed for a reducing or flat rate (Not set shows the rate the app works out); new Outstanding balance with interest, as an alternative to the outstanding principal, used as what's still to pay",
+        "Loans: EMIs left is always the tenure less the EMIs paid; a rate that doesn't quite fit the EMI changes the last EMI, not the count"
+      ]
+    },
     {
       "v": 65,
       "changes": [
@@ -88,14 +99,6 @@
         "Savings: a + button replaces the Deposit, Withdraw, Move and New pot buttons. On a pot's page it adds a deposit, withdrawal or move for that pot. A new deposit can start a New pot from its pot list and returns with what you typed. The timeline can be filtered to deposits or withdrawals",
         "Budget tab: the category filter is a dropdown, and every tab scrolls far enough to clear the buttons on the right",
         "Feedback button: 14 icons to pick from in Settings > Appearance, all about getting in touch"
-      ]
-    },
-    {
-      "v": 56,
-      "changes": [
-        "Budget tab: tapping Monthly EMIs shows only the EMI lines, and tapping Put into savings jumps to the month's savings. Saved this month and Spent from savings open to show each entry. New category filter above the expense list. The summary now shows Still to pay and Salary balance",
-        "Feedback and guidance-report emails no longer repeat the app and screen versions in the message; they stay in the subject",
-        "Feedback button: no gap above the bottom in Settings, and you can choose its icon (Settings > Appearance > Feedback button)"
       ]
     }
   ]
