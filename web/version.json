@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,10 +18,19 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 28,
-  "note": "Repeating payments (Payment due, every month): next month's reminder is there straight away, not only after this one has passed. A new amount follows to the later reminders, and deleting one stops the repeat; Repeating budget lines (Repeats every month): saving one puts the new amount into every lat",
+  "apk": 29,
+  "note": "Monthly tab: tapping Salary credited or Extra cash received shows that month's credits with date, source and amount (bank SMS and the ones you entered); tap any of them to edit it. The round + inside each tile adds a new one; Salary is now a list like extra cash. A salary total you typed earlier bec",
   "minApk": 0,
   "notes": [
+    {
+      "v": 62,
+      "changes": [
+        "Monthly tab: tapping Salary credited or Extra cash received shows that month's credits with date, source and amount (bank SMS and the ones you entered); tap any of them to edit it. The round + inside each tile adds a new one",
+        "Salary is now a list like extra cash. A salary total you typed earlier became an entry, so every month's total is unchanged",
+        "Loans: every open loan with a fixed EMI now moves on by one EMI each month by itself (on its EMI day, or the 1st if none is set), so EMIs paid, % paid, amount paid and amount left update without you logging it. Your loans start with January's EMI, so today's figures stay as they are. Untick \"Deducted automatically every month\" on a loan you pay irregularly",
+        "App 1.29: the Edit button on a transaction notification opens that transaction's edit screen"
+      ]
+    },
     {
       "v": 61,
       "changes": [
@@ -88,15 +97,6 @@
       "v": 53,
       "changes": [
         "App 1.26: the home-screen icon's hidden edge (only seen while the icon opens, closes or zooms) is now plain teal instead of a mirrored copy of the artwork. The icon itself looks the same"
-      ]
-    },
-    {
-      "v": 52,
-      "changes": [
-        "The app is now called Sitrio, with its new icon (wallet and swoosh on teal). Your data, backups and updates carry on exactly as before",
-        "New look: warm ivory background with white cards, deep teal buttons, saffron for the + button and selected choices, green for income and terracotta for spending. Dark mode uses its own \"Saffron Tide\" colours. If you had the old pink accent it changes to teal once; you can still pick another in Settings \u203a Appearance",
-        "The Sitrio logo appears in Settings \u203a About and on the lock screen. Excel exports are named Sitrio_budget_\u2026",
-        "App 1.25: the home-screen icon and name, the launch screen colours and notification badge colours follow the new look"
       ]
     }
   ]
