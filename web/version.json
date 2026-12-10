@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -19,9 +19,17 @@
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
   "apk": 29,
-  "note": "Tick-box lines (e.g. Deducted automatically every month, Closed / settled) are normal size again in every form; Save, Cancel and Delete stay at the bottom of the screen while you scroll a form; A small calculator button sits in every amount box; Loans: Back, Cancel or Save from Pay EMI or Extra paym",
+  "note": "Loans: a loan's page says just Closes in <month>; for a reducing-rate loan with your bank's outstanding principal and an EMI day, interest is now counted by the day as banks do, with the Settlement amount today shown; Calculator button in every number box; Edit loan: the bank's figures (outstanding ",
   "minApk": 0,
   "notes": [
+    {
+      "v": 67,
+      "changes": [
+        "Loans: a loan's page says just Closes in <month>; for a reducing-rate loan with your bank's outstanding principal and an EMI day, interest is now counted by the day as banks do, with the Settlement amount today shown",
+        "Calculator button in every number box",
+        "Edit loan: the bank's figures (outstanding principal or balance, as on) and the interest (type, annual rate) each sit together as one group"
+      ]
+    },
     {
       "v": 66,
       "changes": [
@@ -91,14 +99,6 @@
         "One tools button: Add, Pending actions (its count shows on the button) and Feedback now sit in it with the other tools, and the separate round buttons are gone. Settings has the button too, with Feedback in it",
         "Add buttons beside Expenses (Budget tab) and Pots (Savings), and above Bills (Monthly tab)",
         "Settings > Appearance: the Feedback position setting is gone; its icon and colour stay"
-      ]
-    },
-    {
-      "v": 57,
-      "changes": [
-        "Savings: a + button replaces the Deposit, Withdraw, Move and New pot buttons. On a pot's page it adds a deposit, withdrawal or move for that pot. A new deposit can start a New pot from its pot list and returns with what you typed. The timeline can be filtered to deposits or withdrawals",
-        "Budget tab: the category filter is a dropdown, and every tab scrolls far enough to clear the buttons on the right",
-        "Feedback button: 14 icons to pick from in Settings > Appearance, all about getting in touch"
       ]
     }
   ]

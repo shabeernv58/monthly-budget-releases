@@ -11,13 +11,13 @@
   "fonts/nunito-latin-600-normal.woff2": "45f437de32ff5973eb5616b43c1308bf9fe897442f3d78a603c4cd0a06d66573",
   "fonts/space-grotesk-latin-500-normal.woff2": "1b1a8131d9edf975d9decee81e2f2bf504812f7a4f498e5500f28a613e22e64c",
   "fonts/space-grotesk-latin-600-normal.woff2": "685bbbf69fa616df1ef81847c85fc76be097ddfb3468ff2257be54511ab3130f",
-  "index.html": "52262577b07c64036870f80c7b5632717c30ade09b0bf8b7f2c4f211d9cb8975",
+  "index.html": "b2297a8a01e3ea0f27abc67c9c7704d39f6b76b29eedc19e1b3f1edd13c70a5e",
   "jspdf.plugin.autotable.min.js": "2223830cf9a1ec85af014cc71b37c1b1eb566f3d18b2ab8071e96af822c58bdb",
   "jspdf.umd.min.js": "85ba2cc3ff858a20fa49fe6e457bec863ea40b55a9f3725e58a940e62f6f61a4",
   "sms-rules.json": "a07da2512a89dc0deb5b758c43c4096a6253bc71c63783575f9e6fb1c2904f79",
-  "version.json": "25d513cdb7fabe6d4b69cc0cf70b4b5e7af85baa253b00c44478215deaa8113a",
+  "version.json": "2a563790f0336786d5f9f6662c8efcdbccb6cdf228539d517cd56b4c47591567",
   "xlsx.full.min.js": "cc015130aa8521e7f088f88898eba949ccdcbfb38df0bd129b44b7273c3a6f41"
  },
- "sig": "MEUCIQDkR93ea8Vg0/Q4ZbYpcEK0V208nMb4lndtfmhWpWuM3gIgfW7fZDqunIgVIISF5u8Qd57In+E3XJ1u4Q0fQyxU29s=",
- "version": 66
+ "sig": "MEYCIQDw7exEbf0XnWlw3O0VwoZwNp0nDvakC4xVu65ovH30LAIhAP6iPEdblHOeJBMbFP3pTMQ4UDZ2Au+2i2PF5hdfvSfb",
+ "version": 67
 }
