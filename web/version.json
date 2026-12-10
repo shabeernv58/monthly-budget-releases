@@ -1,5 +1,5 @@
 {
-  "version": 67,
+  "version": 68,
   "files": [
     "index.html",
     "xlsx.full.min.js",
@@ -18,10 +18,16 @@
     "fonts/barlow-condensed-latin-400-normal.woff2",
     "fonts/barlow-condensed-latin-600-normal.woff2"
   ],
-  "apk": 29,
-  "note": "Loans: a loan's page says just Closes in <month>; for a reducing-rate loan with your bank's outstanding principal and an EMI day, interest is now counted by the day as banks do, with the Settlement amount today shown; Calculator button in every number box; Edit loan: the bank's figures (outstanding ",
+  "apk": 30,
+  "note": "App 1.30: tapping Edit, Set due date or another button on a notification now clears that notification; other notifications stay",
   "minApk": 0,
   "notes": [
+    {
+      "v": 68,
+      "changes": [
+        "App 1.30: tapping Edit, Set due date or another button on a notification now clears that notification; other notifications stay"
+      ]
+    },
     {
       "v": 67,
       "changes": [
@@ -91,14 +97,6 @@
       "v": 59,
       "changes": [
         "Budget tab: Expenses and + Add sit on one line; the Categories button there is gone (arrange and edit categories in Settings > Categories). Filter by category is now a dropdown that shows each category's icon, name and number of lines, like the category list"
-      ]
-    },
-    {
-      "v": 58,
-      "changes": [
-        "One tools button: Add, Pending actions (its count shows on the button) and Feedback now sit in it with the other tools, and the separate round buttons are gone. Settings has the button too, with Feedback in it",
-        "Add buttons beside Expenses (Budget tab) and Pots (Savings), and above Bills (Monthly tab)",
-        "Settings > Appearance: the Feedback position setting is gone; its icon and colour stay"
       ]
     }
   ]
